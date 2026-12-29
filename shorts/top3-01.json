@@ -1,0 +1,41 @@
+{
+  "id": "top3-01",
+  "series": "SOULLOCK Top 3",
+  "template": "fullbleed",
+  "slug": "parrot",
+  "source_comp": "SOULLOCK Comp 1",
+  "clips": [
+    {
+      "rank": 3,
+      "src": "edit/clips/07_hoot_what.mp4",
+      "streamer": "@hoot",
+      "in": 1.0,
+      "out": 15.6
+    },
+    {
+      "rank": 2,
+      "src": "edit/clips/16_lordnm_goat.mp4",
+      "streamer": "@LordNM",
+      "in": 7.0,
+      "out": 27.43
+    },
+    {
+      "rank": 1,
+      "src": "edit/clips/10_lightbringer_almost.mp4",
+      "streamer": "@LIGHTBRINGER",
+      "in": 5.0,
+      "out": 20.17
+    }
+  ],
+  "sfx": [
+    { "clip_rank": 1, "src_time": 19.15, "file": "impact.wav", "gain": 0.5 }
+  ],
+  "master_gain_db": -1.5,
+  "copy": {
+    "title": "And He Got Hit by a F*cking Parrot | SOULLOCK Top 3",
+    "caption": "A self-own, a rage quit, and a parrot. Deadlock in three acts. @hoot @LordNM @LIGHTBRINGER - full comp on the channel",
+    "hashtags": "#deadlock #deadlockclips #deadlockhighlights #soullock",
+    "description": "A self-own, a rage quit, and a parrot. Deadlock in three acts.\n\nFull comp (16 clips, 14 streamers, 5:27): [COMP 1 LINK - add once Comp 1 is live]\n\n#deadlock #deadlockclips #deadlockhighlights #soullock",
+    "question": "Who had it worse: @hoot, @LordNM or @LIGHTBRINGER? Full comp's on the channel."
+  }
+}

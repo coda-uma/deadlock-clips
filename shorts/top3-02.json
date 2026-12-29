@@ -1,0 +1,38 @@
+{
+  "id": "top3-02",
+  "series": "SOULLOCK Top 3",
+  "template": "fullbleed",
+  "slug": "aura",
+  "source_comp": "SOULLOCK Comp 1",
+  "clips": [
+    {
+      "rank": 3,
+      "src": "edit/clips/09_pinnkpawz_i-luv-u-i-luv-u.mp4",
+      "streamer": "@pinnkpawz",
+      "in": 14.9,
+      "out": 28.9
+    },
+    {
+      "rank": 2,
+      "src": "edit/clips/13_cf3clips_mlg-moment.mp4",
+      "streamer": "@CF3clips",
+      "in": 3.6,
+      "out": 22.3
+    },
+    {
+      "rank": 1,
+      "src": "edit/clips/04_pge4_wtf.mp4",
+      "streamer": "@pge4",
+      "in": 4.5,
+      "out": 15.5
+    }
+  ],
+  "master_gain_db": -1.5,
+  "copy": {
+    "title": "Was That My Aura? | SOULLOCK Top 3",
+    "caption": "A rampage, a shot from another zip code, and a man questioning his own aura. Deadlock in three acts. @pinnkpawz @CF3clips @pge4 - full comp on the channel",
+    "hashtags": "#deadlock #deadlockclips #deadlockhighlights #soullock",
+    "description": "A rampage, a shot from another zip code, and a man questioning his own aura. Deadlock in three acts.\n\nFull comp (16 clips, 14 streamers, 5:27): [COMP 1 LINK - add once Comp 1 is live]\n\n#deadlock #deadlockclips #deadlockhighlights #soullock",
+    "question": "Which one got you: the rampage, the cross-map shot, or \"was that my aura?\" Full comp's on the channel."
+  }
+}
